@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#scoreboard{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(3, 3, 109);
+    width: 600px;
+}
+
+#board1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    color: red;
+}
+
+#buttons1{
+    margin-top: 40px;
+}
+
+#board2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    color: red;
+}
+
+#buttons2{
+    margin-top: 40px;
+}
